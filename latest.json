@@ -1,0 +1,11 @@
+{
+  "versionCode": 11104,
+  "versionName": "1.11.4",
+  "apk": "https://raw.githubusercontent.com/matisseduffield/tally-releases/main/Tally-v1.11.4.apk",
+  "size": 513632,
+  "sha256": "c57090aa8fff40230bb8f3b82a169c3a0019d2e976023a3e50dd38fd7e5f66d4",
+  "publishedAt": "2026-12-02T12:14:20Z",
+  "notes": [
+    "A new icon"
+  ]
+}
